@@ -1,0 +1,18 @@
+{
+  "A": {
+    "gruAccuracy": 0.5798,
+    "exactFilterAccuracy": 0.5935,
+    "chance": 0.125,
+    "meanKL_exact_to_gru": 0.0466,
+    "heldOutSequences": 1500,
+    "turnsPerSequence": 14
+  },
+  "B": {
+    "gruAccuracy": 0.5938,
+    "exactFilterAccuracy": 0.5935,
+    "chance": 0.125,
+    "meanKL_exact_to_gru": 0.0037,
+    "heldOutSequences": 1500,
+    "turnsPerSequence": 14
+  }
+}

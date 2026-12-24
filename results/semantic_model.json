@@ -1,0 +1,132 @@
+{
+  "buckets": 4096,
+  "caveat": "accuracy on real conversations unknown",
+  "data": {
+    "heldOutPhrases": 128,
+    "sha256": "c1aebbf08201c521",
+    "source": "synthetic, engineer-written, not human-annotated",
+    "trainPhrases": 896
+  },
+  "dim": 48,
+  "heldOut": {
+    "accuracy": 0.3594,
+    "confusion": [
+      [
+        2,
+        0,
+        3,
+        4,
+        1,
+        1,
+        1,
+        4
+      ],
+      [
+        1,
+        8,
+        4,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        5,
+        3,
+        4,
+        1,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        2,
+        5,
+        4,
+        0,
+        1,
+        0,
+        4
+      ],
+      [
+        0,
+        5,
+        3,
+        2,
+        5,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        2,
+        0,
+        1,
+        8,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        8,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        10
+      ]
+    ],
+    "meanNLL": 1.7987,
+    "n": 128,
+    "perLanguage": {
+      "de": 0.312,
+      "en": 0.25,
+      "es": 0.25,
+      "fr": 0.375,
+      "hi": 0.312,
+      "ja": 0.625,
+      "pt": 0.375,
+      "zh": 0.375
+    }
+  },
+  "hidden": 48,
+  "labels": [
+    "friendly",
+    "neutral",
+    "venting",
+    "vulnerable",
+    "playful",
+    "sarcastic",
+    "hostile",
+    "confused"
+  ],
+  "leaveOneLanguageOut": {
+    "de": 0.2031,
+    "en": 0.25,
+    "es": 0.3281,
+    "fr": 0.25,
+    "hi": 0.2344,
+    "ja": 0.1562,
+    "pt": 0.5625,
+    "zh": 0.1719
+  },
+  "majorityBaseline": 0.125,
+  "model": "hashed-char-ngram-embedding-bag-mlp",
+  "version": "kinora.semantic/1"
+}

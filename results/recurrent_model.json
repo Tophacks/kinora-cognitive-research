@@ -1,0 +1,24 @@
+{
+  "data": "simulator only (synthetic Markov chain + Gaussian features), not human conversations",
+  "model": "GRU(32)",
+  "objective": "B: KL to exact filtering posterior",
+  "results": {
+    "A": {
+      "chance": 0.125,
+      "exactFilterAccuracy": 0.5935,
+      "gruAccuracy": 0.5798,
+      "heldOutSequences": 1500,
+      "meanKL_exact_to_gru": 0.0466,
+      "turnsPerSequence": 14
+    },
+    "B": {
+      "chance": 0.125,
+      "exactFilterAccuracy": 0.5935,
+      "gruAccuracy": 0.5938,
+      "heldOutSequences": 1500,
+      "meanKL_exact_to_gru": 0.0037,
+      "turnsPerSequence": 14
+    }
+  },
+  "version": "kinora.recurrent/1"
+}
